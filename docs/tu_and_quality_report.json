@@ -1,0 +1,56 @@
+{
+  "game": "Michigan - Report from Hell",
+  "elf": "SLES_530.73",
+  "gp": "0x0025eb70",
+  "tu_scan": {
+    "total_studio_functions": 2393,
+    "total_tu_groups": 2393,
+    "multi_function_tu_groups": 0,
+    "functions_in_multi_groups": 0,
+    "largest_tu_group_size": 1,
+    "must_cut_boundaries": [],
+    "top_multi_tu_groups": []
+  },
+  "sdk_masked_signature_count": 34,
+  "readability_and_abi": {
+    "silo_decomp_metrics": {
+      "files_scanned": 6,
+      "structs_recovered": "8 / 8 (100.00%)",
+      "struct_fields_named": "164 / 164 (100.00%)",
+      "padding_fields_excluded": 22,
+      "field_uses_named": "11 / 11 (100.00%)",
+      "bit_operations_named": "0 / 0 (100.00%)",
+      "raw_pointer_offset_casts": 0,
+      "gotos": 0,
+      "match_comments": 0
+    },
+    "reference_kfiv_decomp_metrics": null,
+    "lint_rule_counts": {
+      "files_checked": 6,
+      "clean_files": 6,
+      "total_findings": 0,
+      "rule_counts": {
+        "m2c-name": 0,
+        "raw-type": 0,
+        "short-name": 0,
+        "hex-name": 0,
+        "match-artifact": 0,
+        "local-struct": 0,
+        "generic-type": 0,
+        "offset-cast": 0,
+        "hw-define": 0,
+        "compound-assign": 0,
+        "pasted-types": 0,
+        "inline-address": 0,
+        "proto-conflict": 0,
+        "raw-case-label": 0,
+        "unnamed-bitmask": 0
+      }
+    },
+    "reference_lint_rule_counts": null,
+    "cross_tu_abi_mismatches": {},
+    "cross_tu_abi_mismatch_count": 0
+  },
+  "retail_bugs_mapped_count": 0,
+  "retail_bugs_sample": []
+}

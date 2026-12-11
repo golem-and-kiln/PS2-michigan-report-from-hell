@@ -1,0 +1,10 @@
+{
+  "mode": "semantic",
+  "platform": "ps2",
+  "game": "Michigan - Report from Hell (Europe) (En,Fr,Es,It)",
+  "binary_id": "SLES_530.73",
+  "verify_label": "Semantic C99 + Oracle",
+  "compiler": "clang -std=gnu99",
+  "sdk_policy": "quarantined",
+  "oracle_repo": "../recomp"
+}

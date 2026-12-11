@@ -1,0 +1,108 @@
+{
+  "elf_name": "SLES_530.73",
+  "size_bytes": 1405104,
+  "sha256": "d2018b931d0542c50ed1c1b2773460b0620dedebe938be649cf5d4d190ba1cad",
+  "e_machine": 8,
+  "e_flags": "0x20924000",
+  "entry_point": "0x00100008",
+  "gp_value": "0x0025eb70",
+  "gp_source": ".reginfo (ri_gp_value)",
+  "is_unstripped": false,
+  "symtab_total_entries": 0,
+  "symtab_function_count": 0,
+  "estimated_mips_stack_prologues": 1811,
+  "segments": [
+    {
+      "index": 0,
+      "vaddr": "0x00100000",
+      "file_offset": "0x00000080",
+      "file_size": 1404544,
+      "mem_size": 2724352,
+      "flags": "RWX"
+    },
+    {
+      "index": 1,
+      "vaddr": "0x00399200",
+      "file_offset": "0x00156f00",
+      "file_size": 0,
+      "mem_size": 0,
+      "flags": "RW-"
+    }
+  ],
+  "sections": [
+    {
+      "index": 1,
+      "name": ".shstrtab",
+      "vaddr": "0x00000000",
+      "file_offset": "0x00156f00",
+      "size": 45
+    },
+    {
+      "index": 2,
+      "name": ".strtab",
+      "vaddr": "0x00000000",
+      "file_offset": "0x00000000",
+      "size": 0
+    },
+    {
+      "index": 3,
+      "name": ".symtab",
+      "vaddr": "0x00000000",
+      "file_offset": "0x00000000",
+      "size": 0
+    },
+    {
+      "index": 4,
+      "name": "",
+      "vaddr": "0x00100000",
+      "file_offset": "0x00000080",
+      "size": 1404544
+    },
+    {
+      "index": 6,
+      "name": ".comment",
+      "vaddr": "0x00000000",
+      "file_offset": "0x00156f2d",
+      "size": 43
+    },
+    {
+      "index": 7,
+      "name": ".reginfo",
+      "vaddr": "0x00000000",
+      "file_offset": "0x00156f58",
+      "size": 24
+    }
+  ],
+  "detected_sdk_markers": [
+    "_start",
+    "cri",
+    "printf",
+    "sceCd",
+    "sceGs",
+    "sceMc",
+    "sceMpeg",
+    "sceSd",
+    "sceSif"
+  ],
+  "sample_disc_and_asset_strings": [
+    "[libpad.a = %d.%d, padman.irx = %d.%d]",
+    "libmc: too old release of mcserv.irx",
+    "libmc: too old release of mcman.irx",
+    "cdrom0:\\IOPRP300.IMG;1",
+    "cdrom0:\\SIO2MAN.IRX;1",
+    "cdrom0:\\PADMAN.IRX;1",
+    "cdrom0:\\MCMAN.IRX;1",
+    "cdrom0:\\MCSERV.IRX;1",
+    "cdrom0:\\CDVDSTM.IRX;1",
+    "cdrom0:\\LIBSD.IRX;1",
+    "cdrom0:\\SDRDRV.IRX;1",
+    "cdrom0:\\MODMIDI.IRX;1",
+    "cdrom0:\\MODHSYN.IRX;1",
+    "cdrom0:\\MODSEIN.IRX;1",
+    "cdrom0:\\STRADPCM.IRX;1",
+    "cdrom0:\\SKSOUND.IRX;1",
+    "cdrom0:\\SKSADPCM.IRX;1",
+    "cdrom0:\\GHMSOUND.IRX;1"
+  ],
+  "sample_unstripped_functions": []
+}

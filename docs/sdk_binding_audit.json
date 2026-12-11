@@ -1,0 +1,319 @@
+{
+  "game": "Michigan - Report from Hell",
+  "boot_elf": "SLES_530.73",
+  "entry_pc": "0x00100008",
+  "crc32": "0x3FAC78C9",
+  "already_stubbed_in_recomp": 260,
+  "recovered_dropped_config_stubs": 0,
+  "recovered_rodata_sdk_stubs": 1,
+  "total_auto_bound_handlers": 1,
+  "recovered_indirect_table_entries": 0,
+  "recovered_indirect_resume_pcs": 0,
+  "skipped_todo_stubs_preserved_as_mips": [],
+  "sif_rpc_sid_audit": [
+    {
+      "sid": "0x80000001",
+      "service": "FILEIO (BIOS ROM)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001134D8",
+        "0x001134E4",
+        "0x00115398"
+      ]
+    },
+    {
+      "sid": "0x80000002",
+      "service": "SIFCMD_CHANGE_SADDR (Kernel)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001134FC",
+        "0x00113B3C",
+        "0x00113B54",
+        "0x00113B88",
+        "0x00119AD8"
+      ]
+    },
+    {
+      "sid": "0x80000003",
+      "service": "IOPHEAP (BIOS ROM)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00118750",
+        "0x00119A4C"
+      ]
+    },
+    {
+      "sid": "0x80000006",
+      "service": "LOADFILE / MODLOAD (BIOS ROM)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00118C88"
+      ]
+    },
+    {
+      "sid": "0x80000008",
+      "service": "SIF_CMDC_INIT_CMD (Kernel)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00113ABC",
+        "0x00113DFC",
+        "0x00113E88",
+        "0x001140C0",
+        "0x00114164",
+        "0x001149A0"
+      ]
+    },
+    {
+      "sid": "0x80000009",
+      "service": "SIF_CMDC_RPC_END (Kernel)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00113AF0",
+        "0x00113D54",
+        "0x00114128",
+        "0x00114264",
+        "0x001142C0"
+      ]
+    },
+    {
+      "sid": "0x8000000A",
+      "service": "SIF_CMDC_RPC_BIND (Kernel)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00113B08",
+        "0x00113D24",
+        "0x001144B8",
+        "0x00114524",
+        "0x0011497C"
+      ]
+    },
+    {
+      "sid": "0x8000000C",
+      "service": "SIF_CMDC_RPC_CALL (Kernel)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00113B20",
+        "0x00113E78",
+        "0x00113FAC",
+        "0x00114008"
+      ]
+    },
+    {
+      "sid": "0x80000010",
+      "service": "CUSTOM_GAME_IRX_OR_UNKNOWN",
+      "known_hle_or_emu": false,
+      "callsites": [
+        "0x0011AFC8",
+        "0x0011B848",
+        "0x0011B9E8",
+        "0x0011BAE8",
+        "0x0011BE3C"
+      ]
+    },
+    {
+      "sid": "0x80000011",
+      "service": "FILEIO_HELPER_1 (BIOS ROM)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00115328"
+      ]
+    },
+    {
+      "sid": "0x80000012",
+      "service": "CDPOFF (BIOS ROM)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00122A98",
+        "0x00122BC8"
+      ]
+    },
+    {
+      "sid": "0x80000013",
+      "service": "FILEIO_HELPER_2 (BIOS ROM)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00115344"
+      ]
+    },
+    {
+      "sid": "0x80000016",
+      "service": "CUSTOM_GAME_IRX_OR_UNKNOWN",
+      "known_hle_or_emu": false,
+      "callsites": [
+        "0x0011C1E4",
+        "0x0011C310"
+      ]
+    },
+    {
+      "sid": "0x80000019",
+      "service": "CUSTOM_GAME_IRX_OR_UNKNOWN",
+      "known_hle_or_emu": false,
+      "callsites": [
+        "0x00124B30",
+        "0x00124BD0"
+      ]
+    },
+    {
+      "sid": "0x8000001C",
+      "service": "CUSTOM_GAME_IRX_OR_UNKNOWN",
+      "known_hle_or_emu": false,
+      "callsites": [
+        "0x001B0E78"
+      ]
+    },
+    {
+      "sid": "0x80000020",
+      "service": "CUSTOM_GAME_IRX_OR_UNKNOWN",
+      "known_hle_or_emu": false,
+      "callsites": [
+        "0x001CB41C"
+      ]
+    },
+    {
+      "sid": "0x80000069",
+      "service": "CUSTOM_GAME_IRX_OR_UNKNOWN",
+      "known_hle_or_emu": false,
+      "callsites": [
+        "0x0011C5F8"
+      ]
+    },
+    {
+      "sid": "0x80000080",
+      "service": "CUSTOM_GAME_IRX_OR_UNKNOWN",
+      "known_hle_or_emu": false,
+      "callsites": [
+        "0x001CBC7C"
+      ]
+    },
+    {
+      "sid": "0x800000FF",
+      "service": "CUSTOM_GAME_IRX_OR_UNKNOWN",
+      "known_hle_or_emu": false,
+      "callsites": [
+        "0x0016D800",
+        "0x0016D918"
+      ]
+    },
+    {
+      "sid": "0x80000100",
+      "service": "PADMAN_0 (HLE / PS2_Peripherals)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00124950"
+      ]
+    },
+    {
+      "sid": "0x80000101",
+      "service": "PADMAN_1 (HLE / PS2_Peripherals)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001249A4"
+      ]
+    },
+    {
+      "sid": "0x80000120",
+      "service": "CUSTOM_GAME_IRX_OR_UNKNOWN",
+      "known_hle_or_emu": false,
+      "callsites": [
+        "0x001CBC1C",
+        "0x001CBC54"
+      ]
+    },
+    {
+      "sid": "0x80000400",
+      "service": "MCSERV (HLE / 8MB Virtual MC)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x001260BC"
+      ]
+    },
+    {
+      "sid": "0x80000592",
+      "service": "CDVDFSV_INIT (BIOS ROM HLE)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00123500"
+      ]
+    },
+    {
+      "sid": "0x80000593",
+      "service": "CDVDFSV_SCMD (BIOS ROM HLE)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00123308"
+      ]
+    },
+    {
+      "sid": "0x80000595",
+      "service": "CDVDFSV_NCMD (BIOS ROM HLE)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00123008"
+      ]
+    },
+    {
+      "sid": "0x80000597",
+      "service": "CDVDFSV_SEARCHFILE (BIOS ROM HLE)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00122CD8"
+      ]
+    },
+    {
+      "sid": "0x8000059A",
+      "service": "CDVDFSV_DISKREADY (BIOS ROM HLE)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x00123808"
+      ]
+    },
+    {
+      "sid": "0x8000059C",
+      "service": "CUSTOM_GAME_IRX_OR_UNKNOWN",
+      "known_hle_or_emu": false,
+      "callsites": [
+        "0x001239F4"
+      ]
+    },
+    {
+      "sid": "0x80000701",
+      "service": "SDRDRV_MAIN (ps2xIOP + IopEmulator)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x0011C778"
+      ]
+    },
+    {
+      "sid": "0x80000704",
+      "service": "SDRDRV_CB (ps2xIOP + IopEmulator)",
+      "known_hle_or_emu": true,
+      "callsites": [
+        "0x0011CEA0"
+      ]
+    },
+    {
+      "sid": "0x80000780",
+      "service": "CUSTOM_GAME_IRX_OR_UNKNOWN",
+      "known_hle_or_emu": false,
+      "callsites": [
+        "0x0012FCA0"
+      ]
+    },
+    {
+      "sid": "0x80000A92",
+      "service": "CUSTOM_GAME_IRX_OR_UNKNOWN",
+      "known_hle_or_emu": false,
+      "callsites": [
+        "0x00193630",
+        "0x00193714"
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "address": "0x00123728",
+      "handler": "sceCdDiskReady",
+      "source": ".rodata (OLD DiskReady Call | Libcdvd bind err CdDiskReady | DiskReady ended)"
+    }
+  ]
+}
