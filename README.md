@@ -47,10 +47,11 @@
 - `config/` — Symbol tables (`symbol_addrs.txt`), function catalogs, and override manifests
 - `docs/` — Explorer's Guide (`GUIDE.md`), architecture notes, hardware atlases, and progress badges
 - `bridge/` — Auto-generated ABI glue connecting C99 units to a local recompiler (no manual editing needed)
+- `pc-port/` — Native Windows C/C++ PC port source (`PS2Recomp` bridge, `parallel-gs` Vulkan/SDL2 renderer, `libchdr` `.chd` streaming, Golem F1 Overlay, and Universal Menu Mouse UX & Intro Skips)
 
 ## PC Port & Golem Play
 
-A native Golem PC port + **Golem Play** release package for **Michigan: Report from Hell** is planned/upcoming once its recomp/HAL pipeline is implemented.
+Native Windows x64 PC port in [`pc-port/`](pc-port/) (`michigan.exe` unified executable) supporting direct retail `.chd`/`.iso` disc streaming via `libchdr`, the Obsidian Golem F1 Overlay (`F1` settings, `F5`/`F9` quicksave/load, controls/rumble), Universal Menu Mouse UX & Intro Skips, and `mods/` support — paired with your own legally dumped PAL (`SLES_530.73`) disc image.
 
 ## Legal & Clean-Room Notice
 

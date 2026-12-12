@@ -4,7 +4,6 @@
 # Retail binaries, ROMs & disc images
 baserom/
 roms/
-game/
 *.iso
 *.bin
 *.cue
