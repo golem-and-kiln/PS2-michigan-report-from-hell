@@ -49,7 +49,7 @@
 - `bridge/` — Auto-generated ABI glue connecting C99 units to a local recompiler (no manual editing needed)
 - `pc-port/` — Native Windows C/C++ PC port source (`PS2Recomp` bridge, `parallel-gs` Vulkan/SDL2 renderer, `libchdr` `.chd` streaming, Golem F1 Overlay, and Universal Menu Mouse UX & Intro Skips)
 
-## PC Port & Golem Play
+## PC Port & Golem
 
 Native Windows x64 PC port in [`pc-port/`](pc-port/) (`michigan.exe` unified executable) supporting direct retail `.chd`/`.iso` disc streaming via `libchdr`, the Obsidian Golem F1 Overlay (`F1` settings, `F5`/`F9` quicksave/load, controls/rumble), Universal Menu Mouse UX & Intro Skips, and `mods/` support — paired with your own legally dumped PAL (`SLES_530.73`) disc image.
 
