@@ -12,24 +12,13 @@
 
 ---
 
-**`mrfhps2`** splits the clean vanilla decompilation and the native PC port / mods into two unmistakable top-level folders for **Michigan: Report from Hell** (PS2):
-
-| Folder | Purpose |
-|---|---|
-| **[`Kiln Decomp/`](Kiln%20Decomp/)** | Clean-room vanilla semantic C99 decompilation (`src/`, `include/`, `config/`, `docs/`, `bridge/`) &mdash; kept strictly separate from PC port changes and mods so researchers can inspect or appraise the vanilla decomp directly. |
-| **[`Golem PC Port/`](Golem%20PC%20Port/)** | Native PC port source, HAL, patches, CMake build configuration, and siloed `mods/` built with **Kiln** for **Golem**. |
-
-Clean-room semantic C99 decompilation, recovered type definitions, symbol maps, and hardware documentation live under **`Kiln Decomp/`**, while the native PC port source and mods live under **`Golem PC Port/`**.
-
 > **Start Here:** New to the decompilation? Read the **[Explorer's Guide (`Kiln Decomp/docs/GUIDE.md`)](Kiln%20Decomp/docs/GUIDE.md)** to jump straight to gameplay, combat, menu, audio, or save code.
 
 ## Kiln Decomp Progress
 
-- **C99 Source Units:** `118` clean files (`71,469` lines, `0` lint findings)
-- **Functions & Symbols:** `2,709` semantic C99 functions / `3,531` named symbols
-- **Recovered Types:** `873` structs / `6,882` named fields / `659` named globals
-
-## Subsystem Map (`Kiln Decomp/src/game/`)
+- 118 files totaling 71,469 lines of code
+- 2,709 functions with 3,531 symbols named
+- 873 structs, 6,882 fields, 659 globals
 
 | Folder | Files | Purpose |
 |---|---:|---|
@@ -48,10 +37,6 @@ Clean-room semantic C99 decompilation, recovered type definitions, symbol maps, 
 | [`Kiln Decomp/src/game/render/`](Kiln%20Decomp/src/game/render/) | 23 | Scene rendering, particle emitters, lighting, and draw queues |
 | [`Kiln Decomp/src/game/save/`](Kiln%20Decomp/src/game/save/) | 3 | Save state serialization and memory card integration |
 | [`Kiln Decomp/src/game/vtable/`](Kiln%20Decomp/src/game/vtable/) | 10 | Vtable subsystem routines and state |
-
-## Golem PC Port Contents (`Golem PC Port/`)
-
-Native Windows x64 PC port source (port/, game/, patches/, CMakeLists.txt).
 
 ## Legal & Clean-Room Notice
 
