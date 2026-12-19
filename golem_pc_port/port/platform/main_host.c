@@ -762,7 +762,7 @@ static void parse_options(int argc, char **argv) {
         port_options.disc = port_default_disc_path();
     }
     if (port_options.disc == NULL) {
-        fprintf(stderr, "michigan needs your own Michigan disc: --disc <image.chd|image.iso|folder> (or MICH_DISC)\n");
+        fprintf(stderr, "michigan needs your own Michigan disc: drop your .chd/.iso into 'drop rom here', pass --disc <image.chd|image.iso|folder> (or MICH_DISC), or launch via Golem\n");
         usage(argv[0]);
     }
 }
