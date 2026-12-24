@@ -70,7 +70,7 @@ typedef struct MichSceneAnimHeader {
     u16 frame_count_10;
 } MichSceneAnimHeader;
 
-typedef struct MichSceneAnimSlot {
+typedef struct MichSceneCAnimSlot {
     u8 reserved_00[0x20];
     s32 header_ptr_20;
     s32 active_ptr_24;
@@ -79,7 +79,7 @@ typedef struct MichSceneAnimSlot {
     u16 hit_enabled_2c;
     u8 reserved_2e[0x36];
     u16 state_64;
-} MichSceneAnimSlot;
+} MichSceneCAnimSlot;
 
 typedef struct MichSceneEntry24 {
     u8 bytes_00[0x24];
@@ -146,7 +146,7 @@ typedef struct MichSceneTrack {
 STATIC_ASSERT(offsetof(MichSceneModelNode, next_ptr_08) == 0x08, "MichSceneModelNode next_ptr_08 mismatch");
 STATIC_ASSERT(offsetof(MichSceneModelNode, slot_id_10) == 0x10, "MichSceneModelNode slot_id_10 mismatch");
 STATIC_ASSERT(offsetof(MichSceneTask, active_10) == 0x10, "MichSceneTask active_10 mismatch");
-STATIC_ASSERT(offsetof(MichSceneAnimSlot, state_64) == 0x64, "MichSceneAnimSlot state_64 mismatch");
+STATIC_ASSERT(offsetof(MichSceneCAnimSlot, state_64) == 0x64, "MichSceneAnimSlot state_64 mismatch");
 STATIC_ASSERT(offsetof(MichSceneActorSlot, anim_slots_d0) == 0xD0, "MichSceneActorSlot anim_slots_d0 mismatch");
 STATIC_ASSERT(offsetof(MichSceneActorSlot, cam_items_184) == 0x184, "MichSceneActorSlot cam_items_184 mismatch");
 STATIC_ASSERT(offsetof(MichSceneActorSlot, world_4f0) == 0x4F0, "MichSceneActorSlot world_4f0 mismatch");

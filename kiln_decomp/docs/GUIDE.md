@@ -4,9 +4,9 @@ A plain-English map of the **Michigan - Report from Hell (Europe) (En,Fr,Es,It)*
 
 ## Quick Stats
 
-- **Source Units:** `118` C99 files (`71,469` lines, `0` readability lint findings)
-- **Functions & Symbols:** `2,709` lifted functions / `3,531` named symbols
-- **Recovered Types:** `873` structs, `6,931` named fields, `659` named globals
+- 118 files totaling 71,469 lines of code
+- 2,709 functions with 3,531 symbols named
+- 873 structs, 6,882 fields, 659 globals
 
 ## Where to Find Things (`src/game/`)
 

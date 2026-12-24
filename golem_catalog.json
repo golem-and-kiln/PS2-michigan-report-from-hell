@@ -14,5 +14,7 @@
   "libretroSystem": "Sony_-_PlayStation_2",
   "libretroName": "Michigan - Report from Hell (Europe) (En,Fr,Es,It)",
   "wikipediaSlug": "Michigan:_Report_from_Hell",
-  "steamGridDbGameId": 34959
+  "steamGridDbGameId": 34959,
+  "isPlayable": false,
+  "isFinished": false
 }

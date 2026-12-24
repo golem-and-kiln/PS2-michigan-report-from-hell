@@ -31,7 +31,7 @@ static s32 scene_pack_ptr(const void *ptr) {
     return (s32)(u32)raw;
 }
 
-static s32 scene_anim_slot_advance_state(MichSceneAnimSlot *slot) {
+static s32 scene_anim_slot_advance_state(MichSceneCAnimSlot *slot) {
     if (slot->state_64 == 1U) {
         slot->state_64 = 3U;
         slot->flags_2a = (u16)(slot->flags_2a | SCENE_FLAG_0008);
@@ -40,7 +40,7 @@ static s32 scene_anim_slot_advance_state(MichSceneAnimSlot *slot) {
     return 0;
 }
 
-static s32 scene_anim_slot_rewind(MichSceneAnimSlot *slot) {
+static s32 scene_anim_slot_rewind(MichSceneCAnimSlot *slot) {
     if ((slot->flags_2a & 0x0004U) != 0U || slot->active_ptr_24 == 0) {
         slot->frame_28 = 0;
     } else {
@@ -342,7 +342,7 @@ f32 Render_ProcessStep_171(s32 val_a, s32 val_b, s32 val_c, s32 val_d, s32 val_e
     Anim_ProcessStep_029(val_e, val_c, val_d, 1);
     /* TODO: game_protos.h declares Anim_ProcessStep_012 taking void *; binary passes (&slot->anim_slots_d0[0], val_e, val_b, &query). */
     if (Anim_ProcessStep_012(&slot->anim_slots_d0[0]) > 0) {
-        MichSceneAnimSlot *hit_node;
+        MichSceneCAnimSlot *hit_node;
 
         slot->hit_dist_ccc = query.dist_18;
         slot->hit_normal_cd0 = query.normal_00;
@@ -370,7 +370,7 @@ s32 Render_ProcessStep_172(s32 val_a, s32 val_b, s32 val_c) {
     Actor_GetOrSetField_060(&query);
     /* TODO: game_protos.h declares Anim_ProcessStep_013 taking void *; binary passes (&slot->anim_slots_d0[0], val_c, val_b, &query). */
     if (Anim_ProcessStep_013(&slot->anim_slots_d0[0]) > 0) {
-        MichSceneAnimSlot *hit_node;
+        MichSceneCAnimSlot *hit_node;
 
         slot->hit_dist_ccc = query.dist_18;
         slot->hit_normal_cd0 = query.normal_00;
